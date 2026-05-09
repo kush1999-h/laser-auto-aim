@@ -1,0 +1,56 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Known faces directory (if it contains user data)
+known_faces/*.jpg
+known_faces/*.png
+known_faces/*.jpeg
+
+# Calibration data (optional - uncomment if sensitive)
+# servo_calibration.json
+
+# Environment files
+.env
+.env.local

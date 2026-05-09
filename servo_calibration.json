@@ -1,0 +1,17 @@
+{
+  "pan_offset_deg": 0.0,
+  "tilt_offset_deg": 0.0,
+  "mirror": true,
+  "rotate_180": true,
+  "invert_pan": true,
+  "invert_tilt": false,
+  "hfov_deg": 70.0,
+  "vfov_deg": 43.0,
+  "demo_distance_m": 2.0,
+  "baseline": {
+    "bx_m": 0.05,
+    "by_m": 0.0,
+    "bz_m": 0.0
+  },
+  "created_at": "2025-10-31T17:43:04.337312Z"
+}
